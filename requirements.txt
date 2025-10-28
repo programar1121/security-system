@@ -1,0 +1,7 @@
+# Add your project dependencies here
+flask
+tensorflow
+hyperledger-fabric-sdk
+numpy
+pandas
+scikit-learn
